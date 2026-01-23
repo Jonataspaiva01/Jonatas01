@@ -10,6 +10,7 @@ Oi Me chamo Jonatas paiva, tenho 27 anos e sou natural de São Paulo.Atualmente,
 ### 🤖 Linguagens e Tecnologias
 
 
+
 />
 <img 
     align="left" 
@@ -18,7 +19,7 @@ Oi Me chamo Jonatas paiva, tenho 27 anos e sou natural de São Paulo.Atualmente,
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-
+/>
 
 <br/>
 <br/>
