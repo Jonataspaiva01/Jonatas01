@@ -3,7 +3,7 @@
 
 **`Desenvolvedor Backend`**
 
-Me chamo Jonatas paiva, tenho 27 anos e sou natural de São Paulo.Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Unicessumar. Sou apaixonada por tecnologia e compartilho meu conhecimento através do   Instagram, com o perfil chamado "[Jhow codes]([https://www.instagram.com/dev_em_dev/](https://www.instagram.com/jhowcodes/?hl=da/)".
+oi Me chamo Jonatas paiva, tenho 27 anos e sou natural de São Paulo.Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Unicessumar. Sou apaixonada por tecnologia e compartilho meu conhecimento através do   Instagram, com o perfil chamado "[Jhow codes]([https://www.instagram.com/dev_em_dev/](https://www.instagram.com/jhowcodes/?hl=da/)".
 
 ---
 
